@@ -63,7 +63,7 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-Download `model.pt` (176 MB) and `model.onnx` (352 MB) from the release of this repository and put them into `final/`, only these two.
+Download `model.pt` (176 MB) and `model.onnx` (352 MB) from the [release of this repository](https://github.com/zahanych-ai/photo-quality-inspector/releases/tag/v1.0) and put them into `final/`, only these two.
 
 ### Judge a Folder of Photos
 
