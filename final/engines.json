@@ -1,0 +1,44 @@
+{
+ "pictures": 120,
+ "threads": 8,
+ "card": {
+  "milliseconds_for_one_picture": 44.3,
+  "of_it_the_model": 37.7,
+  "slowest": 63.5,
+  "card_degrees_before_and_after": [
+   65,
+   68
+  ],
+  "load_of_the_computer": 8.6
+ },
+ "processor": {
+  "milliseconds_for_one_picture": 592.9,
+  "of_it_the_model": 587.1,
+  "slowest": 702.1,
+  "card_degrees_before_and_after": [
+   67,
+   68
+  ],
+  "load_of_the_computer": 9.1
+ },
+ "onnx": {
+  "milliseconds_for_one_picture": 705.1,
+  "of_it_the_model": 679.4,
+  "slowest": 941.5,
+  "card_degrees_before_and_after": [
+   74,
+   74
+  ],
+  "load_of_the_computer": 19.8
+ },
+ "processor against onnx": {
+  "largest_difference_of_a_score": 9e-06,
+  "largest_difference_in_a_map": 2.3e-05,
+  "different_verdicts": 0
+ },
+ "card against onnx": {
+  "largest_difference_of_a_score": 0.000783,
+  "largest_difference_in_a_map": 0.005852,
+  "different_verdicts": 0
+ }
+}

@@ -1,0 +1,842 @@
+{
+ "candle": [
+  {
+   "id": "t00259",
+   "image": "images/t00259.jpg",
+   "label": "good"
+  },
+  {
+   "id": "t03975",
+   "image": "images/t03975.jpg",
+   "label": "good"
+  },
+  {
+   "id": "t01681",
+   "image": "images/t01681.jpg",
+   "label": "good"
+  },
+  {
+   "id": "t04788",
+   "image": "images/t04788.jpg",
+   "label": "good"
+  },
+  {
+   "id": "t03260",
+   "image": "images/t03260.jpg",
+   "label": "defective",
+   "defect": "foreign particals on candle, wax melded out of the candle",
+   "box": [
+    0,
+    850,
+    339,
+    843
+   ]
+  },
+  {
+   "id": "t04651",
+   "image": "images/t04651.jpg",
+   "label": "defective",
+   "defect": "different colour spot",
+   "box": [
+    510,
+    517,
+    962,
+    967
+   ]
+  },
+  {
+   "id": "t01632",
+   "image": "images/t01632.jpg",
+   "label": "defective",
+   "defect": "chunk of wax missing",
+   "box": [
+    344,
+    411,
+    832,
+    918
+   ]
+  },
+  {
+   "id": "t06053",
+   "image": "images/t06053.jpg",
+   "label": "defective",
+   "defect": "damaged corner of packaging",
+   "box": [
+    971,
+    1116,
+    428,
+    518
+   ]
+  }
+ ],
+ "capsules": [
+  {
+   "id": "t01437",
+   "image": "images/t01437.jpg",
+   "label": "good"
+  },
+  {
+   "id": "t05802",
+   "image": "images/t05802.jpg",
+   "label": "good"
+  },
+  {
+   "id": "t04064",
+   "image": "images/t04064.jpg",
+   "label": "good"
+  },
+  {
+   "id": "t05645",
+   "image": "images/t05645.jpg",
+   "label": "good"
+  },
+  {
+   "id": "t01840",
+   "image": "images/t01840.jpg",
+   "label": "defective",
+   "defect": "bubble, discolor, scratch, leak, misshape",
+   "box": [
+    749,
+    929,
+    187,
+    393
+   ]
+  },
+  {
+   "id": "t03587",
+   "image": "images/t03587.jpg",
+   "label": "defective",
+   "defect": "bubble, discolor",
+   "box": [
+    409,
+    422,
+    80,
+    91
+   ]
+  },
+  {
+   "id": "t00301",
+   "image": "images/t00301.jpg",
+   "label": "defective",
+   "defect": "bubble, discolor, scratch, leak, misshape",
+   "box": [
+    220,
+    426,
+    39,
+    220
+   ]
+  },
+  {
+   "id": "t06481",
+   "image": "images/t06481.jpg",
+   "label": "defective",
+   "defect": "bubble, discolor, scratch, leak",
+   "box": [
+    68,
+    237,
+    445,
+    569
+   ]
+  }
+ ],
+ "cashew": [
+  {
+   "id": "t00470",
+   "image": "images/t00470.jpg",
+   "label": "good"
+  },
+  {
+   "id": "t06177",
+   "image": "images/t06177.jpg",
+   "label": "good"
+  },
+  {
+   "id": "t04428",
+   "image": "images/t04428.jpg",
+   "label": "good"
+  },
+  {
+   "id": "t00198",
+   "image": "images/t00198.jpg",
+   "label": "good"
+  },
+  {
+   "id": "t04493",
+   "image": "images/t04493.jpg",
+   "label": "defective",
+   "defect": "burnt",
+   "box": [
+    803,
+    855,
+    421,
+    511
+   ]
+  },
+  {
+   "id": "t05088",
+   "image": "images/t05088.jpg",
+   "label": "defective",
+   "defect": "same colour spot",
+   "box": [
+    428,
+    458,
+    419,
+    471
+   ]
+  },
+  {
+   "id": "t02535",
+   "image": "images/t02535.jpg",
+   "label": "defective",
+   "defect": "corner or edge breakage",
+   "box": [
+    759,
+    855,
+    465,
+    540
+   ]
+  },
+  {
+   "id": "t03100",
+   "image": "images/t03100.jpg",
+   "label": "defective",
+   "defect": "small scratches",
+   "box": [
+    882,
+    980,
+    633,
+    784
+   ]
+  }
+ ],
+ "chewinggum": [
+  {
+   "id": "t02828",
+   "image": "images/t02828.jpg",
+   "label": "good"
+  },
+  {
+   "id": "t04159",
+   "image": "images/t04159.jpg",
+   "label": "good"
+  },
+  {
+   "id": "t02866",
+   "image": "images/t02866.jpg",
+   "label": "good"
+  },
+  {
+   "id": "t06317",
+   "image": "images/t06317.jpg",
+   "label": "good"
+  },
+  {
+   "id": "t04648",
+   "image": "images/t04648.jpg",
+   "label": "defective",
+   "defect": "chunk of gum missing",
+   "box": [
+    494,
+    829,
+    580,
+    764
+   ]
+  },
+  {
+   "id": "t06430",
+   "image": "images/t06430.jpg",
+   "label": "defective",
+   "defect": "scratches",
+   "box": [
+    736,
+    999,
+    589,
+    868
+   ]
+  },
+  {
+   "id": "t01149",
+   "image": "images/t01149.jpg",
+   "label": "defective",
+   "defect": "similar colour spot",
+   "box": [
+    917,
+    1000,
+    474,
+    574
+   ]
+  },
+  {
+   "id": "t05414",
+   "image": "images/t05414.jpg",
+   "label": "defective",
+   "defect": "corner missing",
+   "box": [
+    325,
+    1112,
+    705,
+    801
+   ]
+  }
+ ],
+ "fryum": [
+  {
+   "id": "t03770",
+   "image": "images/t03770.jpg",
+   "label": "good"
+  },
+  {
+   "id": "t04720",
+   "image": "images/t04720.jpg",
+   "label": "good"
+  },
+  {
+   "id": "t02836",
+   "image": "images/t02836.jpg",
+   "label": "good"
+  },
+  {
+   "id": "t00605",
+   "image": "images/t00605.jpg",
+   "label": "good"
+  },
+  {
+   "id": "t01371",
+   "image": "images/t01371.jpg",
+   "label": "defective",
+   "defect": "corner or edge breakage",
+   "box": [
+    467,
+    543,
+    504,
+    581
+   ]
+  },
+  {
+   "id": "t02182",
+   "image": "images/t02182.jpg",
+   "label": "defective",
+   "defect": "middle breakage",
+   "box": [
+    730,
+    825,
+    599,
+    695
+   ]
+  },
+  {
+   "id": "t03691",
+   "image": "images/t03691.jpg",
+   "label": "defective",
+   "defect": "different colour spot",
+   "box": [
+    705,
+    718,
+    468,
+    495
+   ]
+  },
+  {
+   "id": "t05014",
+   "image": "images/t05014.jpg",
+   "label": "defective",
+   "defect": "similar colour spot",
+   "box": [
+    724,
+    770,
+    758,
+    775
+   ]
+  }
+ ],
+ "macaroni1": [
+  {
+   "id": "t00386",
+   "image": "images/t00386.jpg",
+   "label": "good"
+  },
+  {
+   "id": "t03403",
+   "image": "images/t03403.jpg",
+   "label": "good"
+  },
+  {
+   "id": "t05339",
+   "image": "images/t05339.jpg",
+   "label": "good"
+  },
+  {
+   "id": "t00397",
+   "image": "images/t00397.jpg",
+   "label": "good"
+  },
+  {
+   "id": "t01295",
+   "image": "images/t01295.jpg",
+   "label": "defective",
+   "defect": "chip around edge and corner",
+   "box": [
+    846,
+    926,
+    629,
+    698
+   ]
+  },
+  {
+   "id": "t02323",
+   "image": "images/t02323.jpg",
+   "label": "defective",
+   "defect": "similar colour spot",
+   "box": [
+    1122,
+    1153,
+    654,
+    699
+   ]
+  },
+  {
+   "id": "t06040",
+   "image": "images/t06040.jpg",
+   "label": "defective",
+   "defect": "different colour spot",
+   "box": [
+    410,
+    427,
+    268,
+    292
+   ]
+  },
+  {
+   "id": "t02460",
+   "image": "images/t02460.jpg",
+   "label": "defective",
+   "defect": "middle breakage, small scratches",
+   "box": [
+    439,
+    990,
+    333,
+    399
+   ]
+  }
+ ],
+ "macaroni2": [
+  {
+   "id": "t02488",
+   "image": "images/t02488.jpg",
+   "label": "good"
+  },
+  {
+   "id": "t05774",
+   "image": "images/t05774.jpg",
+   "label": "good"
+  },
+  {
+   "id": "t01920",
+   "image": "images/t01920.jpg",
+   "label": "good"
+  },
+  {
+   "id": "t03237",
+   "image": "images/t03237.jpg",
+   "label": "good"
+  },
+  {
+   "id": "t01246",
+   "image": "images/t01246.jpg",
+   "label": "defective",
+   "defect": "small scratches",
+   "box": [
+    1151,
+    1192,
+    728,
+    854
+   ]
+  },
+  {
+   "id": "t05953",
+   "image": "images/t05953.jpg",
+   "label": "defective",
+   "defect": "small chip around edge",
+   "box": [
+    272,
+    331,
+    384,
+    440
+   ]
+  },
+  {
+   "id": "t00558",
+   "image": "images/t00558.jpg",
+   "label": "defective",
+   "defect": "color spot similar to the object",
+   "box": [
+    1062,
+    1086,
+    205,
+    235
+   ]
+  },
+  {
+   "id": "t05826",
+   "image": "images/t05826.jpg",
+   "label": "defective",
+   "defect": "different color spot",
+   "box": [
+    706,
+    729,
+    282,
+    305
+   ]
+  }
+ ],
+ "pcb1": [
+  {
+   "id": "t02127",
+   "image": "images/t02127.jpg",
+   "label": "good"
+  },
+  {
+   "id": "t05410",
+   "image": "images/t05410.jpg",
+   "label": "good"
+  },
+  {
+   "id": "t03886",
+   "image": "images/t03886.jpg",
+   "label": "good"
+  },
+  {
+   "id": "t01608",
+   "image": "images/t01608.jpg",
+   "label": "good"
+  },
+  {
+   "id": "t00669",
+   "image": "images/t00669.jpg",
+   "label": "defective",
+   "defect": "melt, scratch",
+   "box": [
+    612,
+    752,
+    781,
+    874
+   ]
+  },
+  {
+   "id": "t05200",
+   "image": "images/t05200.jpg",
+   "label": "defective",
+   "defect": "bent",
+   "box": [
+    587,
+    734,
+    744,
+    874
+   ]
+  },
+  {
+   "id": "t02272",
+   "image": "images/t02272.jpg",
+   "label": "defective",
+   "defect": "missing",
+   "box": [
+    265,
+    614,
+    363,
+    711
+   ]
+  },
+  {
+   "id": "t06225",
+   "image": "images/t06225.jpg",
+   "label": "defective",
+   "defect": "melt",
+   "box": [
+    578,
+    704,
+    800,
+    889
+   ]
+  }
+ ],
+ "pcb2": [
+  {
+   "id": "t02795",
+   "image": "images/t02795.jpg",
+   "label": "good"
+  },
+  {
+   "id": "t04994",
+   "image": "images/t04994.jpg",
+   "label": "good"
+  },
+  {
+   "id": "t06196",
+   "image": "images/t06196.jpg",
+   "label": "good"
+  },
+  {
+   "id": "t05307",
+   "image": "images/t05307.jpg",
+   "label": "good"
+  },
+  {
+   "id": "t06333",
+   "image": "images/t06333.jpg",
+   "label": "defective",
+   "defect": "missing",
+   "box": [
+    548,
+    736,
+    162,
+    346
+   ]
+  },
+  {
+   "id": "t02176",
+   "image": "images/t02176.jpg",
+   "label": "defective",
+   "defect": "melt",
+   "box": [
+    227,
+    293,
+    285,
+    584
+   ]
+  },
+  {
+   "id": "t04887",
+   "image": "images/t04887.jpg",
+   "label": "defective",
+   "defect": "scratch",
+   "box": [
+    477,
+    734,
+    578,
+    761
+   ]
+  },
+  {
+   "id": "t01241",
+   "image": "images/t01241.jpg",
+   "label": "defective",
+   "defect": "bent",
+   "box": [
+    685,
+    759,
+    348,
+    533
+   ]
+  }
+ ],
+ "pcb3": [
+  {
+   "id": "t02242",
+   "image": "images/t02242.jpg",
+   "label": "good"
+  },
+  {
+   "id": "t01270",
+   "image": "images/t01270.jpg",
+   "label": "good"
+  },
+  {
+   "id": "t03485",
+   "image": "images/t03485.jpg",
+   "label": "good"
+  },
+  {
+   "id": "t00272",
+   "image": "images/t00272.jpg",
+   "label": "good"
+  },
+  {
+   "id": "t03865",
+   "image": "images/t03865.jpg",
+   "label": "defective",
+   "defect": "missing",
+   "box": [
+    257,
+    506,
+    352,
+    614
+   ]
+  },
+  {
+   "id": "t00054",
+   "image": "images/t00054.jpg",
+   "label": "defective",
+   "defect": "melt",
+   "box": [
+    880,
+    994,
+    317,
+    554
+   ]
+  },
+  {
+   "id": "t02410",
+   "image": "images/t02410.jpg",
+   "label": "defective",
+   "defect": "scratch",
+   "box": [
+    954,
+    1041,
+    307,
+    443
+   ]
+  },
+  {
+   "id": "t01659",
+   "image": "images/t01659.jpg",
+   "label": "defective",
+   "defect": "bent",
+   "box": [
+    1026,
+    1221,
+    364,
+    539
+   ]
+  }
+ ],
+ "pcb4": [
+  {
+   "id": "t03990",
+   "image": "images/t03990.jpg",
+   "label": "good"
+  },
+  {
+   "id": "t04762",
+   "image": "images/t04762.jpg",
+   "label": "good"
+  },
+  {
+   "id": "t02961",
+   "image": "images/t02961.jpg",
+   "label": "good"
+  },
+  {
+   "id": "t01886",
+   "image": "images/t01886.jpg",
+   "label": "good"
+  },
+  {
+   "id": "t03986",
+   "image": "images/t03986.jpg",
+   "label": "defective",
+   "defect": "missing",
+   "box": [
+    772,
+    980,
+    387,
+    593
+   ]
+  },
+  {
+   "id": "t01835",
+   "image": "images/t01835.jpg",
+   "label": "defective",
+   "defect": "wrong place, dirt",
+   "box": [
+    777,
+    1026,
+    486,
+    661
+   ]
+  },
+  {
+   "id": "t02095",
+   "image": "images/t02095.jpg",
+   "label": "defective",
+   "defect": "damage",
+   "box": [
+    635,
+    722,
+    688,
+    738
+   ]
+  },
+  {
+   "id": "t05420",
+   "image": "images/t05420.jpg",
+   "label": "defective",
+   "defect": "extra",
+   "box": [
+    561,
+    618,
+    464,
+    577
+   ]
+  }
+ ],
+ "pipe_fryum": [
+  {
+   "id": "t04941",
+   "image": "images/t04941.jpg",
+   "label": "good"
+  },
+  {
+   "id": "t03875",
+   "image": "images/t03875.jpg",
+   "label": "good"
+  },
+  {
+   "id": "t04554",
+   "image": "images/t04554.jpg",
+   "label": "good"
+  },
+  {
+   "id": "t05269",
+   "image": "images/t05269.jpg",
+   "label": "good"
+  },
+  {
+   "id": "t04649",
+   "image": "images/t04649.jpg",
+   "label": "defective",
+   "defect": "corner and edge breakage",
+   "box": [
+    794,
+    900,
+    408,
+    540
+   ]
+  },
+  {
+   "id": "t06266",
+   "image": "images/t06266.jpg",
+   "label": "defective",
+   "defect": "different colour spot",
+   "box": [
+    695,
+    716,
+    581,
+    601
+   ]
+  },
+  {
+   "id": "t01934",
+   "image": "images/t01934.jpg",
+   "label": "defective",
+   "defect": "similar colour spot",
+   "box": [
+    413,
+    448,
+    578,
+    608
+   ]
+  },
+  {
+   "id": "t05145",
+   "image": "images/t05145.jpg",
+   "label": "defective",
+   "defect": "small scratches",
+   "box": [
+    419,
+    717,
+    423,
+    537
+   ]
+  }
+ ]
+}

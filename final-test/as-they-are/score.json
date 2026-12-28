@@ -1,0 +1,300 @@
+{
+ "counts": {
+  "candle": {
+   "defective": 40,
+   "found": 37,
+   "found_or_shown": 37,
+   "good": 400,
+   "rejected": 2,
+   "shown": 2,
+   "found_range": [
+    0.8013576634835684,
+    0.9741639744267374
+   ],
+   "rejected_range": [
+    0.0013722529423762734,
+    0.01804491859572699
+   ]
+  },
+  "capsules": {
+   "defective": 40,
+   "found": 38,
+   "found_or_shown": 40,
+   "good": 241,
+   "rejected": 0,
+   "shown": 0,
+   "found_range": [
+    0.8349612250489412,
+    0.9861793327384413
+   ],
+   "rejected_range": [
+    0.0,
+    0.015689576834119486
+   ]
+  },
+  "cashew": {
+   "defective": 40,
+   "found": 38,
+   "found_or_shown": 39,
+   "good": 200,
+   "rejected": 4,
+   "shown": 2,
+   "found_range": [
+    0.8349612250489412,
+    0.9861793327384413
+   ],
+   "rejected_range": [
+    0.007804426362159347,
+    0.05028708724004507
+   ]
+  },
+  "chewinggum": {
+   "defective": 40,
+   "found": 38,
+   "found_or_shown": 38,
+   "good": 201,
+   "rejected": 2,
+   "shown": 0,
+   "found_range": [
+    0.8349612250489412,
+    0.9861793327384413
+   ],
+   "rejected_range": [
+    0.0027329718000322738,
+    0.03554765226953201
+   ]
+  },
+  "fryum": {
+   "defective": 40,
+   "found": 39,
+   "found_or_shown": 40,
+   "good": 200,
+   "rejected": 0,
+   "shown": 1,
+   "found_range": [
+    0.8711863091181636,
+    0.9955731685462955
+   ],
+   "rejected_range": [
+    0.0,
+    0.018845326668962936
+   ]
+  },
+  "macaroni1": {
+   "defective": 40,
+   "found": 39,
+   "found_or_shown": 39,
+   "good": 400,
+   "rejected": 1,
+   "shown": 0,
+   "found_range": [
+    0.8711863091181636,
+    0.9955731685462955
+   ],
+   "rejected_range": [
+    0.00044144778192630255,
+    0.014023285228591623
+   ]
+  },
+  "macaroni2": {
+   "defective": 40,
+   "found": 39,
+   "found_or_shown": 39,
+   "good": 400,
+   "rejected": 1,
+   "shown": 0,
+   "found_range": [
+    0.8711863091181636,
+    0.9955731685462955
+   ],
+   "rejected_range": [
+    0.00044144778192630255,
+    0.014023285228591623
+   ]
+  },
+  "pcb1": {
+   "defective": 40,
+   "found": 39,
+   "found_or_shown": 39,
+   "good": 402,
+   "rejected": 5,
+   "shown": 4,
+   "found_range": [
+    0.8711863091181636,
+    0.9955731685462955
+   ],
+   "rejected_range": [
+    0.005324072904621568,
+    0.02878150842127365
+   ]
+  },
+  "pcb2": {
+   "defective": 40,
+   "found": 39,
+   "found_or_shown": 39,
+   "good": 400,
+   "rejected": 3,
+   "shown": 3,
+   "found_range": [
+    0.8711863091181636,
+    0.9955731685462955
+   ],
+   "rejected_range": [
+    0.00255388917540412,
+    0.021815720890284482
+   ]
+  },
+  "pcb3": {
+   "defective": 40,
+   "found": 39,
+   "found_or_shown": 39,
+   "good": 402,
+   "rejected": 4,
+   "shown": 1,
+   "found_range": [
+    0.8711863091181636,
+    0.9955731685462955
+   ],
+   "rejected_range": [
+    0.0038760700643807027,
+    0.02530147851317724
+   ]
+  },
+  "pcb4": {
+   "defective": 40,
+   "found": 38,
+   "found_or_shown": 39,
+   "good": 402,
+   "rejected": 2,
+   "shown": 1,
+   "found_range": [
+    0.8349612250489412,
+    0.9861793327384413
+   ],
+   "rejected_range": [
+    0.0013654204948858727,
+    0.017956062585997537
+   ]
+  },
+  "pipe_fryum": {
+   "defective": 40,
+   "found": 40,
+   "found_or_shown": 40,
+   "good": 200,
+   "rejected": 0,
+   "shown": 0,
+   "found_range": [
+    0.9123783975415363,
+    1.0
+   ],
+   "rejected_range": [
+    0.0,
+    0.018845326668962936
+   ]
+  },
+  "all": {
+   "defective": 480,
+   "found": 463,
+   "found_or_shown": 468,
+   "good": 3848,
+   "rejected": 24,
+   "shown": 14,
+   "found_range": [
+    0.9440176527990554,
+    0.9777718958502268
+   ],
+   "rejected_range": [
+    0.004194899204107035,
+    0.009263977396788295
+   ]
+  }
+ },
+ "product_right": 4328,
+ "pictures": 4328,
+ "map": {
+  "candle": {
+   "Strongest point on the defect": 0.875,
+   "On it or one cell beside it": 0.975,
+   "Overlap": 0.1787479069220075,
+   "Overlap in cells": 0.3900369748060789,
+   "AP of cells": 0.693584332482893
+  },
+  "capsules": {
+   "Strongest point on the defect": 1.0,
+   "On it or one cell beside it": 1.0,
+   "Overlap": 0.3634751192459167,
+   "Overlap in cells": 0.6290384883430732,
+   "AP of cells": 0.9407856848638794
+  },
+  "cashew": {
+   "Strongest point on the defect": 0.975,
+   "On it or one cell beside it": 0.975,
+   "Overlap": 0.2581097076961402,
+   "Overlap in cells": 0.47347582610981254,
+   "AP of cells": 0.9522448896808333
+  },
+  "chewinggum": {
+   "Strongest point on the defect": 0.95,
+   "On it or one cell beside it": 1.0,
+   "Overlap": 0.3789764222214185,
+   "Overlap in cells": 0.5980716650654275,
+   "AP of cells": 0.8950552059370656
+  },
+  "fryum": {
+   "Strongest point on the defect": 0.975,
+   "On it or one cell beside it": 1.0,
+   "Overlap": 0.2976589575652935,
+   "Overlap in cells": 0.5281023437478762,
+   "AP of cells": 0.9486590027949697
+  },
+  "macaroni1": {
+   "Strongest point on the defect": 0.95,
+   "On it or one cell beside it": 0.975,
+   "Overlap": 0.1481020114931156,
+   "Overlap in cells": 0.4898991966544039,
+   "AP of cells": 0.7655161967891371
+  },
+  "macaroni2": {
+   "Strongest point on the defect": 0.975,
+   "On it or one cell beside it": 0.975,
+   "Overlap": 0.16477618659140392,
+   "Overlap in cells": 0.5562043862208498,
+   "AP of cells": 0.7739943187119147
+  },
+  "pcb1": {
+   "Strongest point on the defect": 0.925,
+   "On it or one cell beside it": 0.975,
+   "Overlap": 0.2736374986746418,
+   "Overlap in cells": 0.5206207328367315,
+   "AP of cells": 0.8263881319529705
+  },
+  "pcb2": {
+   "Strongest point on the defect": 0.925,
+   "On it or one cell beside it": 0.95,
+   "Overlap": 0.2568110521899736,
+   "Overlap in cells": 0.5274872389888219,
+   "AP of cells": 0.765868324646132
+  },
+  "pcb3": {
+   "Strongest point on the defect": 0.9,
+   "On it or one cell beside it": 0.95,
+   "Overlap": 0.243979316033564,
+   "Overlap in cells": 0.4749769948453043,
+   "AP of cells": 0.7281861180387076
+  },
+  "pcb4": {
+   "Strongest point on the defect": 0.925,
+   "On it or one cell beside it": 0.975,
+   "Overlap": 0.399151016010584,
+   "Overlap in cells": 0.5460153360881775,
+   "AP of cells": 0.801955449955182
+  },
+  "pipe_fryum": {
+   "Strongest point on the defect": 0.925,
+   "On it or one cell beside it": 1.0,
+   "Overlap": 0.3043792047093508,
+   "Overlap in cells": 0.6120595079706934,
+   "AP of cells": 0.9767617918760583
+  }
+ }
+}

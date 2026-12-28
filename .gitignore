@@ -1,0 +1,15 @@
+# more than 100 MB each, too large for a repository: they are files of the release
+final/model.pt
+final/model.onnx
+# made again by the programs
+runs/
+mlruns/
+queue/*pid
+queue/done.txt
+queue/failed.txt
+queue/heat.txt
+__pycache__/
+.venv/
+check/
+out/
+marked.png

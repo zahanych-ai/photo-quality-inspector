@@ -1,0 +1,83 @@
+== 2026-12-25 22:45:45 start try_all 0
+== 2026-12-25 23:10:25 done try_all 0
+== 2026-12-25 23:10:25 start try_low 0
+== 2026-12-25 23:23:39 done try_low 0
+== 2026-12-25 23:23:39 start try_upright 0
+== 2026-12-25 23:48:47 done try_upright 0
+== 2026-12-25 23:48:47 start try_whole 0
+== 2026-12-26 00:02:25 PAUSED by hand (since 23:54:35): the graphics card read 96 degrees, past its own limit
+== 2026-12-26 00:09:12 goes on: card 80, processor 87, disk 67 degrees
+== 2026-12-26 00:13:16 PAUSED by the heat guard: card 90, processor 101, disk 74 degrees.
+== 2026-12-26 01:48:38 goes on: card 79, processor 89, disk 67 degrees
+== 2026-12-26 01:52:48 done try_whole 0
+== 2026-12-26 01:52:48 start try_made_up 0
+== 2026-12-26 02:33:41 done try_made_up 0
+== 2026-12-26 02:33:41 start resnet50 0
+== 2026-12-26 02:56:14 PAUSED by the heat guard: card 90, processor 101, disk 73 degrees.
+== 2026-12-26 04:31:26 goes on: card 79, processor 90, disk 66 degrees
+== 2026-12-26 04:44:18 done resnet50 0
+== 2026-12-26 04:44:18 start try_last6 0
+== 2026-12-26 05:02:24 done try_last6 0
+== 2026-12-26 05:02:24 start try_lora 0
+== 2026-12-26 05:27:20 done try_lora 0
+== 2026-12-26 05:27:20 start try_head 0
+== 2026-12-26 05:35:42 PAUSED by the heat guard: card 90, processor 100, disk 69 degrees.
+== 2026-12-26 05:47:03 goes on: card 78, processor 84, disk 68 degrees
+== 2026-12-26 05:50:11 done try_head 0
+== 2026-12-26 05:50:11 start dinov2 0
+== 2026-12-26 06:02:50 PAUSED by the heat guard: card 90, processor 98, disk 71 degrees.
+== 2026-12-26 06:06:54 goes on: card 76, processor 82, disk 66 degrees
+== 2026-12-26 06:30:08 done dinov2 0
+== 2026-12-26 06:30:08 start dinov2 1
+== 2026-12-26 07:04:23 done dinov2 1
+== 2026-12-26 07:04:23 start dinov2 2
+== 2026-12-26 07:42:32 done dinov2 2
+== 2026-12-26 07:42:32 start dinov2 3
+== 2026-12-26 07:43:36 PAUSED by the heat guard: card 90, processor 101, disk 69 degrees.
+== 2026-12-26 07:48:41 goes on: card 79, processor 86, disk 67 degrees
+== 2026-12-26 08:22:14 done dinov2 3
+== 2026-12-26 08:22:14 start dinov2 4
+== 2026-12-26 08:41:05 PAUSED by the heat guard: card 90, processor 91, disk 70 degrees.
+== 2026-12-26 08:45:50 goes on: card 79, processor 91, disk 67 degrees
+== 2026-12-26 08:50:35 PAUSED by the heat guard: card 90, processor 94, disk 69 degrees.
+== 2026-12-26 08:56:11 goes on: card 76, processor 86, disk 66 degrees
+== 2026-12-26 09:14:40 done dinov2 4
+== 2026-12-26 09:14:40 start dinov2 all
+== 2026-12-26 09:21:06 PAUSED by the heat guard: card 90, processor 100, disk 69 degrees.
+== 2026-12-26 09:26:51 goes on: card 79, processor 92, disk 71 degrees
+== 2026-12-26 09:58:44 done dinov2 all
+== 2026-12-26 09:58:45 start resnet50 1
+== 2026-12-26 10:00:39 stopped by hand
+== 2026-12-27 08:51:06 start resnet50 1
+== 2026-12-27 08:54:07 done resnet50 1
+== 2026-12-27 08:54:07 start resnet50 2
+== 2026-12-27 08:57:54 done resnet50 2
+== 2026-12-27 08:57:54 start resnet50 3
+== 2026-12-27 09:01:47 done resnet50 3
+== 2026-12-27 09:01:47 start resnet50 4
+== 2026-12-27 09:05:48 done resnet50 4
+== 2026-12-27 09:05:48 queue empty
+== 2026-12-27 10:21:56 start dinov2_turned 0
+== 2026-12-27 10:30:56 done dinov2_turned 0
+== 2026-12-27 10:30:56 start dinov2_turned 1
+== 2026-12-27 10:40:07 done dinov2_turned 1
+== 2026-12-27 10:40:07 start dinov2_turned 2
+== 2026-12-27 10:50:21 done dinov2_turned 2
+== 2026-12-27 10:50:21 start dinov2_turned 3
+== 2026-12-27 10:59:31 done dinov2_turned 3
+== 2026-12-27 10:59:31 start dinov2_turned 4
+== 2026-12-27 11:09:01 done dinov2_turned 4
+== 2026-12-27 11:09:01 queue empty
+== 2026-12-27 11:29:16 start dinov2_turned all
+== 2026-12-27 11:38:27 done dinov2_turned all
+== 2026-12-27 11:38:27 start resnet50_turned 0
+== 2026-12-27 11:42:32 done resnet50_turned 0
+== 2026-12-27 11:42:32 start resnet50_turned 1
+== 2026-12-27 11:46:42 done resnet50_turned 1
+== 2026-12-27 11:46:42 start resnet50_turned 2
+== 2026-12-27 11:50:42 done resnet50_turned 2
+== 2026-12-27 11:50:42 start resnet50_turned 3
+== 2026-12-27 11:57:12 done resnet50_turned 3
+== 2026-12-27 11:57:12 start resnet50_turned 4
+== 2026-12-27 12:04:08 done resnet50_turned 4
+== 2026-12-27 12:04:08 queue empty

@@ -1,0 +1,38 @@
+id,product,label,verdict,score,limit,defect in the data,what can be seen,judgement
+s02166,candle,defective,good,-4.07296,-2.89237,chunk of wax missing,"faint flat dent in the wax, hardly visible",faint
+s03562,candle,defective,good,-4.56438,-2.89237,damaged corner of packaging,"rim of the cup bent, wax torn there",clear when enlarged
+s03876,candle,defective,good,-4.60304,-2.89237,"damaged corner of packaging,different colour spot",rough wax at the rim and a tiny spot,faint
+s01223,capsules,defective,look,-2.06052,1.62245,"bubble,discolor",small dark hole in one capsule,clear when enlarged
+s03900,capsules,defective,look,-3.31279,1.62245,"bubble,discolor,scratch,leak","one capsule has leaked, a dark puddle around it",clear
+s03980,cashew,defective,look,-2.50115,-2.42676,small scratches,faint pale scratches,faint
+s04173,cashew,defective,good,-4.21560,-2.42676,same colour spot,patch of nearly the same colour,faint
+s00978,chewinggum,defective,good,-4.67939,-2.93462,corner missing,"two upper corners slightly cut, in shadow",faint
+s04077,chewinggum,defective,good,-4.23986,-2.93462,"corner missing,scratches","corners cut round, scratch at the left edge",faint
+s03962,fryum,defective,look,-3.17159,-3.00000,"similar colour spot,small scratches",tiny red dot,faint
+s01235,macaroni1,defective,good,-4.63518,-3.00000,chip around edge and corner,notch broken out of the opening,clear
+s03465,macaroni2,defective,good,-4.52852,-3.00000,small chip around edge,piece broken out of the opening,clear
+s03994,pcb1,defective,good,-3.89808,-2.16214,missing,all four pins missing,clear
+s00823,pcb2,defective,good,-4.52503,-3.00000,missing,"two small parts missing (C3, C6)",clear
+s02673,pcb3,defective,good,-4.14284,-3.00000,missing,one of three pins missing,clear
+s03958,pcb4,defective,good,-4.39655,-0.46908,extra,large dark disc or hole on the metal socket (FC-75),clear
+s04288,pcb4,defective,look,-3.45693,-0.46908,damage,metal socket torn and bent (FC-75),clear
+s00170,candle,good,defective,-1.31359,-2.89237,,"wick hole filled and slightly grey, no damage to see",nothing clear
+s03738,candle,good,defective,-2.40541,-2.89237,,very faint pink tint at the rim,nothing clear
+s01417,cashew,good,defective,3.12445,-2.42676,,dark brown groove,damage
+s02740,cashew,good,defective,1.95162,-2.42676,,small dark pit,damage
+s02750,cashew,good,defective,2.00998,-2.42676,,slightly paler area,nothing clear
+s04276,cashew,good,defective,-1.50629,-2.42676,,whitish round spot,damage
+s02796,chewinggum,good,defective,1.46714,-2.93462,,fine crack from the left edge,damage
+s00698,macaroni1,good,defective,4.33976,-3.00000,,pale scuffed spots,damage
+s01057,macaroni2,good,defective,2.94706,-3.00000,,white chalky spots at the opening,damage
+s00245,pcb1,good,defective,4.29758,-2.16214,,lump of lint between the pins,foreign matter
+s02715,pcb1,good,defective,1.22378,-2.16214,,white threads over the solder joints,foreign matter
+s04153,pcb1,good,defective,0.66181,-2.16214,,one solder joint a little fuller and duller,nothing clear
+s00346,pcb2,good,defective,-0.73064,-3.00000,,grey smear at the pin holder,damage
+s00928,pcb2,good,defective,4.63456,-3.00000,,one pin bent,damage
+s02568,pcb2,good,defective,-1.96626,-3.00000,,yellowish residue on the pin holder,damage
+s00134,pcb3,good,defective,-0.49814,-3.00000,,"a thin dark line, perhaps a hair",nothing clear
+s02799,pcb3,good,defective,0.36105,-3.00000,,white print smeared around a solder joint,damage
+s03437,pcb3,good,defective,4.21221,-3.00000,,lump of lint on a part,foreign matter
+s00842,pcb4,good,defective,1.58440,-0.46908,,socket dull and stained (FC-75),nothing clear
+s01979,pcb4,good,defective,4.44785,-0.46908,,pale lump beside a part,foreign matter

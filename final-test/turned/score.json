@@ -1,0 +1,116 @@
+{
+ "counts": {
+  "pcb1": {
+   "defective": 40,
+   "found": 40,
+   "found_or_shown": 40,
+   "good": 402,
+   "rejected": 9,
+   "shown": 12,
+   "found_range": [
+    0.9123783975415363,
+    1.0
+   ],
+   "rejected_range": [
+    0.011822251882776025,
+    0.04199546043646826
+   ]
+  },
+  "pcb2": {
+   "defective": 40,
+   "found": 39,
+   "found_or_shown": 39,
+   "good": 400,
+   "rejected": 6,
+   "shown": 5,
+   "found_range": [
+    0.8711863091181636,
+    0.9955731685462955
+   ],
+   "rejected_range": [
+    0.006892291879069094,
+    0.03233463376937552
+   ]
+  },
+  "pcb3": {
+   "defective": 40,
+   "found": 39,
+   "found_or_shown": 39,
+   "good": 402,
+   "rejected": 6,
+   "shown": 4,
+   "found_range": [
+    0.8711863091181636,
+    0.9955731685462955
+   ],
+   "rejected_range": [
+    0.006857913951120934,
+    0.03217570012311155
+   ]
+  },
+  "pcb4": {
+   "defective": 40,
+   "found": 38,
+   "found_or_shown": 39,
+   "good": 402,
+   "rejected": 1,
+   "shown": 2,
+   "found_range": [
+    0.8349612250489412,
+    0.9861793327384413
+   ],
+   "rejected_range": [
+    0.00043925084865450124,
+    0.013954199483891636
+   ]
+  },
+  "all": {
+   "defective": 160,
+   "found": 156,
+   "found_or_shown": 157,
+   "good": 1606,
+   "rejected": 22,
+   "shown": 23,
+   "found_range": [
+    0.9374901067223826,
+    0.9902360075215391
+   ],
+   "rejected_range": [
+    0.009063633908382964,
+    0.02065448436802282
+   ]
+  }
+ },
+ "product_right": 1766,
+ "pictures": 1766,
+ "map": {
+  "pcb1": {
+   "Strongest point on the defect": 0.925,
+   "On it or one cell beside it": 0.975,
+   "Overlap": 0.28196483421487695,
+   "Overlap in cells": 0.541501429330604,
+   "AP of cells": 0.8480169618414619
+  },
+  "pcb2": {
+   "Strongest point on the defect": 0.925,
+   "On it or one cell beside it": 0.95,
+   "Overlap": 0.2582648558903646,
+   "Overlap in cells": 0.5297338059582145,
+   "AP of cells": 0.7724125929690858
+  },
+  "pcb3": {
+   "Strongest point on the defect": 0.825,
+   "On it or one cell beside it": 0.9,
+   "Overlap": 0.239117078154317,
+   "Overlap in cells": 0.4658862271834231,
+   "AP of cells": 0.7183681155431618
+  },
+  "pcb4": {
+   "Strongest point on the defect": 0.975,
+   "On it or one cell beside it": 1.0,
+   "Overlap": 0.40408196308552036,
+   "Overlap in cells": 0.5431812295807765,
+   "AP of cells": 0.802013384541139
+  }
+ }
+}

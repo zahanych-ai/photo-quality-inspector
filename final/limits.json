@@ -1,0 +1,59 @@
+{
+ "rule": "at most 1% of the good training pictures rejected, at most 5% rejected or shown to a person, never below -3.0 and -3.5",
+ "score": "cls",
+ "views": 1,
+ "cfg": {
+  "height": 448,
+  "width": 588
+ },
+ "limits": {
+  "candle": {
+   "reject": -2.892372488975525,
+   "look": -3.5
+  },
+  "capsules": {
+   "reject": 1.6224462687969208,
+   "look": -3.5
+  },
+  "cashew": {
+   "reject": -2.4267622232437134,
+   "look": -3.5
+  },
+  "chewinggum": {
+   "reject": -2.9346190690994263,
+   "look": -3.5
+  },
+  "fryum": {
+   "reject": -3.0,
+   "look": -3.5
+  },
+  "macaroni1": {
+   "reject": -3.0,
+   "look": -3.5
+  },
+  "macaroni2": {
+   "reject": -3.0,
+   "look": -3.5
+  },
+  "pcb1": {
+   "reject": -2.162144660949707,
+   "look": -3.5
+  },
+  "pcb2": {
+   "reject": -3.0,
+   "look": -3.5
+  },
+  "pcb3": {
+   "reject": -3.0,
+   "look": -3.5
+  },
+  "pcb4": {
+   "reject": -0.4690805524587631,
+   "look": -3.5
+  },
+  "pipe_fryum": {
+   "reject": -3.0,
+   "look": -3.5
+  }
+ }
+}

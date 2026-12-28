@@ -1,0 +1,22 @@
+{
+ "model": "resnet50",
+ "height": 448,
+ "width": 588,
+ "seed": 20261225,
+ "weight_decay": 0.05,
+ "batch": [
+  16,
+  6
+ ],
+ "steps_per_epoch": 200,
+ "epochs": 6,
+ "lr_head": 0.001,
+ "lr_backbone": 0.0002,
+ "block_decay": 1.0,
+ "no_flip": [
+  "pcb1",
+  "pcb2",
+  "pcb3",
+  "pcb4"
+ ]
+}

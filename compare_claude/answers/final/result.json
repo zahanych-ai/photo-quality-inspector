@@ -1,0 +1,908 @@
+{
+ "counts": {
+  "Inspector": {
+   "candle": {
+    "defective": 15,
+    "found": 12,
+    "found_or_shown": 13,
+    "good": 15,
+    "rejected": 0,
+    "shown": 0,
+    "found_range": [
+     0.548145510759447,
+     0.9295245070826609
+    ],
+    "rejected_range": [
+     0.0,
+     0.2038833035964871
+    ]
+   },
+   "capsules": {
+    "defective": 15,
+    "found": 13,
+    "found_or_shown": 15,
+    "good": 15,
+    "rejected": 0,
+    "shown": 0,
+    "found_range": [
+     0.6211801694601944,
+     0.9626387412357151
+    ],
+    "rejected_range": [
+     0.0,
+     0.2038833035964871
+    ]
+   },
+   "cashew": {
+    "defective": 15,
+    "found": 14,
+    "found_or_shown": 15,
+    "good": 15,
+    "rejected": 1,
+    "shown": 0,
+    "found_range": [
+     0.7018346989112435,
+     0.9881331046384677
+    ],
+    "rejected_range": [
+     0.01186689536153232,
+     0.2981653010887565
+    ]
+   },
+   "chewinggum": {
+    "defective": 15,
+    "found": 14,
+    "found_or_shown": 14,
+    "good": 15,
+    "rejected": 1,
+    "shown": 0,
+    "found_range": [
+     0.7018346989112435,
+     0.9881331046384677
+    ],
+    "rejected_range": [
+     0.01186689536153232,
+     0.2981653010887565
+    ]
+   },
+   "fryum": {
+    "defective": 15,
+    "found": 14,
+    "found_or_shown": 15,
+    "good": 15,
+    "rejected": 0,
+    "shown": 0,
+    "found_range": [
+     0.7018346989112435,
+     0.9881331046384677
+    ],
+    "rejected_range": [
+     0.0,
+     0.2038833035964871
+    ]
+   },
+   "macaroni1": {
+    "defective": 15,
+    "found": 14,
+    "found_or_shown": 14,
+    "good": 15,
+    "rejected": 0,
+    "shown": 0,
+    "found_range": [
+     0.7018346989112435,
+     0.9881331046384677
+    ],
+    "rejected_range": [
+     0.0,
+     0.2038833035964871
+    ]
+   },
+   "macaroni2": {
+    "defective": 15,
+    "found": 14,
+    "found_or_shown": 14,
+    "good": 15,
+    "rejected": 0,
+    "shown": 0,
+    "found_range": [
+     0.7018346989112435,
+     0.9881331046384677
+    ],
+    "rejected_range": [
+     0.0,
+     0.2038833035964871
+    ]
+   },
+   "pcb1": {
+    "defective": 15,
+    "found": 14,
+    "found_or_shown": 14,
+    "good": 15,
+    "rejected": 2,
+    "shown": 0,
+    "found_range": [
+     0.7018346989112435,
+     0.9881331046384677
+    ],
+    "rejected_range": [
+     0.03736125876428492,
+     0.37881983053980567
+    ]
+   },
+   "pcb2": {
+    "defective": 15,
+    "found": 14,
+    "found_or_shown": 15,
+    "good": 15,
+    "rejected": 0,
+    "shown": 0,
+    "found_range": [
+     0.7018346989112435,
+     0.9881331046384677
+    ],
+    "rejected_range": [
+     0.0,
+     0.2038833035964871
+    ]
+   },
+   "pcb3": {
+    "defective": 15,
+    "found": 15,
+    "found_or_shown": 15,
+    "good": 15,
+    "rejected": 1,
+    "shown": 1,
+    "found_range": [
+     0.7961166964035129,
+     1.0
+    ],
+    "rejected_range": [
+     0.01186689536153232,
+     0.2981653010887565
+    ]
+   },
+   "pcb4": {
+    "defective": 15,
+    "found": 15,
+    "found_or_shown": 15,
+    "good": 15,
+    "rejected": 0,
+    "shown": 0,
+    "found_range": [
+     0.7961166964035129,
+     1.0
+    ],
+    "rejected_range": [
+     0.0,
+     0.2038833035964871
+    ]
+   },
+   "pipe_fryum": {
+    "defective": 15,
+    "found": 15,
+    "found_or_shown": 15,
+    "good": 15,
+    "rejected": 0,
+    "shown": 0,
+    "found_range": [
+     0.7961166964035129,
+     1.0
+    ],
+    "rejected_range": [
+     0.0,
+     0.2038833035964871
+    ]
+   },
+   "all": {
+    "defective": 180,
+    "found": 168,
+    "found_or_shown": 174,
+    "good": 180,
+    "rejected": 5,
+    "shown": 1,
+    "found_range": [
+     0.8871013096262905,
+     0.9614559252285915
+    ],
+    "rejected_range": [
+     0.011922121957608806,
+     0.06336807082873787
+    ]
+   }
+  },
+  "Claude": {
+   "candle": {
+    "defective": 15,
+    "found": 14,
+    "found_or_shown": 15,
+    "good": 15,
+    "rejected": 0,
+    "shown": 0,
+    "found_range": [
+     0.7018346989112435,
+     0.9881331046384677
+    ],
+    "rejected_range": [
+     0.0,
+     0.2038833035964871
+    ]
+   },
+   "capsules": {
+    "defective": 15,
+    "found": 12,
+    "found_or_shown": 14,
+    "good": 15,
+    "rejected": 0,
+    "shown": 0,
+    "found_range": [
+     0.548145510759447,
+     0.9295245070826609
+    ],
+    "rejected_range": [
+     0.0,
+     0.2038833035964871
+    ]
+   },
+   "cashew": {
+    "defective": 15,
+    "found": 13,
+    "found_or_shown": 14,
+    "good": 15,
+    "rejected": 0,
+    "shown": 2,
+    "found_range": [
+     0.6211801694601944,
+     0.9626387412357151
+    ],
+    "rejected_range": [
+     0.0,
+     0.2038833035964871
+    ]
+   },
+   "chewinggum": {
+    "defective": 15,
+    "found": 14,
+    "found_or_shown": 15,
+    "good": 15,
+    "rejected": 0,
+    "shown": 0,
+    "found_range": [
+     0.7018346989112435,
+     0.9881331046384677
+    ],
+    "rejected_range": [
+     0.0,
+     0.2038833035964871
+    ]
+   },
+   "fryum": {
+    "defective": 15,
+    "found": 14,
+    "found_or_shown": 14,
+    "good": 15,
+    "rejected": 0,
+    "shown": 0,
+    "found_range": [
+     0.7018346989112435,
+     0.9881331046384677
+    ],
+    "rejected_range": [
+     0.0,
+     0.2038833035964871
+    ]
+   },
+   "macaroni1": {
+    "defective": 15,
+    "found": 14,
+    "found_or_shown": 15,
+    "good": 15,
+    "rejected": 1,
+    "shown": 2,
+    "found_range": [
+     0.7018346989112435,
+     0.9881331046384677
+    ],
+    "rejected_range": [
+     0.01186689536153232,
+     0.2981653010887565
+    ]
+   },
+   "macaroni2": {
+    "defective": 15,
+    "found": 14,
+    "found_or_shown": 15,
+    "good": 15,
+    "rejected": 0,
+    "shown": 0,
+    "found_range": [
+     0.7018346989112435,
+     0.9881331046384677
+    ],
+    "rejected_range": [
+     0.0,
+     0.2038833035964871
+    ]
+   },
+   "pcb1": {
+    "defective": 15,
+    "found": 15,
+    "found_or_shown": 15,
+    "good": 15,
+    "rejected": 1,
+    "shown": 1,
+    "found_range": [
+     0.7961166964035129,
+     1.0
+    ],
+    "rejected_range": [
+     0.01186689536153232,
+     0.2981653010887565
+    ]
+   },
+   "pcb2": {
+    "defective": 15,
+    "found": 15,
+    "found_or_shown": 15,
+    "good": 15,
+    "rejected": 0,
+    "shown": 0,
+    "found_range": [
+     0.7961166964035129,
+     1.0
+    ],
+    "rejected_range": [
+     0.0,
+     0.2038833035964871
+    ]
+   },
+   "pcb3": {
+    "defective": 15,
+    "found": 15,
+    "found_or_shown": 15,
+    "good": 15,
+    "rejected": 2,
+    "shown": 4,
+    "found_range": [
+     0.7961166964035129,
+     1.0
+    ],
+    "rejected_range": [
+     0.03736125876428492,
+     0.37881983053980567
+    ]
+   },
+   "pcb4": {
+    "defective": 15,
+    "found": 15,
+    "found_or_shown": 15,
+    "good": 15,
+    "rejected": 0,
+    "shown": 0,
+    "found_range": [
+     0.7961166964035129,
+     1.0
+    ],
+    "rejected_range": [
+     0.0,
+     0.2038833035964871
+    ]
+   },
+   "pipe_fryum": {
+    "defective": 15,
+    "found": 15,
+    "found_or_shown": 15,
+    "good": 15,
+    "rejected": 1,
+    "shown": 1,
+    "found_range": [
+     0.7961166964035129,
+     1.0
+    ],
+    "rejected_range": [
+     0.01186689536153232,
+     0.2981653010887565
+    ]
+   },
+   "all": {
+    "defective": 180,
+    "found": 170,
+    "found_or_shown": 177,
+    "good": 180,
+    "rejected": 5,
+    "shown": 10,
+    "found_range": [
+     0.9007683861541395,
+     0.9695467265175343
+    ],
+    "rejected_range": [
+     0.011922121957608806,
+     0.06336807082873787
+    ]
+   }
+  }
+ },
+ "pairs": {
+  "found": {
+   "both": 161,
+   "only_inspector": 7,
+   "only_claude": 9,
+   "neither": 3,
+   "p": 0.803619384765625
+  },
+  "rejected": {
+   "both": 1,
+   "only_inspector": 4,
+   "only_claude": 4,
+   "neither": 171,
+   "p": 1.0
+  }
+ },
+ "ranking": {
+  "Inspector": 0.997037037037037,
+  "Claude": 0.9961111111111111
+ },
+ "difference_range": [
+  [
+   -2.7777777777777777,
+   9.444444444444445
+  ],
+  [
+   -2.7777777777777777,
+   4.444444444444445
+  ]
+ ],
+ "as_delivered": {
+  "counts": {
+   "Inspector": {
+    "candle": {
+     "defective": 15,
+     "found": 13,
+     "found_or_shown": 13,
+     "good": 15,
+     "rejected": 0,
+     "shown": 0,
+     "found_range": [
+      0.6211801694601944,
+      0.9626387412357151
+     ],
+     "rejected_range": [
+      0.0,
+      0.2038833035964871
+     ]
+    },
+    "capsules": {
+     "defective": 15,
+     "found": 14,
+     "found_or_shown": 15,
+     "good": 15,
+     "rejected": 0,
+     "shown": 0,
+     "found_range": [
+      0.7018346989112435,
+      0.9881331046384677
+     ],
+     "rejected_range": [
+      0.0,
+      0.2038833035964871
+     ]
+    },
+    "cashew": {
+     "defective": 15,
+     "found": 15,
+     "found_or_shown": 15,
+     "good": 15,
+     "rejected": 1,
+     "shown": 0,
+     "found_range": [
+      0.7961166964035129,
+      1.0
+     ],
+     "rejected_range": [
+      0.01186689536153232,
+      0.2981653010887565
+     ]
+    },
+    "chewinggum": {
+     "defective": 15,
+     "found": 14,
+     "found_or_shown": 14,
+     "good": 15,
+     "rejected": 1,
+     "shown": 0,
+     "found_range": [
+      0.7018346989112435,
+      0.9881331046384677
+     ],
+     "rejected_range": [
+      0.01186689536153232,
+      0.2981653010887565
+     ]
+    },
+    "fryum": {
+     "defective": 15,
+     "found": 14,
+     "found_or_shown": 15,
+     "good": 15,
+     "rejected": 0,
+     "shown": 0,
+     "found_range": [
+      0.7018346989112435,
+      0.9881331046384677
+     ],
+     "rejected_range": [
+      0.0,
+      0.2038833035964871
+     ]
+    },
+    "macaroni1": {
+     "defective": 15,
+     "found": 14,
+     "found_or_shown": 14,
+     "good": 15,
+     "rejected": 0,
+     "shown": 0,
+     "found_range": [
+      0.7018346989112435,
+      0.9881331046384677
+     ],
+     "rejected_range": [
+      0.0,
+      0.2038833035964871
+     ]
+    },
+    "macaroni2": {
+     "defective": 15,
+     "found": 14,
+     "found_or_shown": 14,
+     "good": 15,
+     "rejected": 0,
+     "shown": 0,
+     "found_range": [
+      0.7018346989112435,
+      0.9881331046384677
+     ],
+     "rejected_range": [
+      0.0,
+      0.2038833035964871
+     ]
+    },
+    "pcb1": {
+     "defective": 15,
+     "found": 14,
+     "found_or_shown": 14,
+     "good": 15,
+     "rejected": 2,
+     "shown": 0,
+     "found_range": [
+      0.7018346989112435,
+      0.9881331046384677
+     ],
+     "rejected_range": [
+      0.03736125876428492,
+      0.37881983053980567
+     ]
+    },
+    "pcb2": {
+     "defective": 15,
+     "found": 15,
+     "found_or_shown": 15,
+     "good": 15,
+     "rejected": 0,
+     "shown": 0,
+     "found_range": [
+      0.7961166964035129,
+      1.0
+     ],
+     "rejected_range": [
+      0.0,
+      0.2038833035964871
+     ]
+    },
+    "pcb3": {
+     "defective": 15,
+     "found": 15,
+     "found_or_shown": 15,
+     "good": 15,
+     "rejected": 1,
+     "shown": 1,
+     "found_range": [
+      0.7961166964035129,
+      1.0
+     ],
+     "rejected_range": [
+      0.01186689536153232,
+      0.2981653010887565
+     ]
+    },
+    "pcb4": {
+     "defective": 15,
+     "found": 15,
+     "found_or_shown": 15,
+     "good": 15,
+     "rejected": 0,
+     "shown": 0,
+     "found_range": [
+      0.7961166964035129,
+      1.0
+     ],
+     "rejected_range": [
+      0.0,
+      0.2038833035964871
+     ]
+    },
+    "pipe_fryum": {
+     "defective": 15,
+     "found": 15,
+     "found_or_shown": 15,
+     "good": 15,
+     "rejected": 0,
+     "shown": 0,
+     "found_range": [
+      0.7961166964035129,
+      1.0
+     ],
+     "rejected_range": [
+      0.0,
+      0.2038833035964871
+     ]
+    },
+    "all": {
+     "defective": 180,
+     "found": 172,
+     "found_or_shown": 174,
+     "good": 180,
+     "rejected": 5,
+     "shown": 1,
+     "found_range": [
+      0.9147630838247718,
+      0.9773099066636939
+     ],
+     "rejected_range": [
+      0.011922121957608806,
+      0.06336807082873787
+     ]
+    }
+   },
+   "Claude": {
+    "candle": {
+     "defective": 15,
+     "found": 14,
+     "found_or_shown": 15,
+     "good": 15,
+     "rejected": 0,
+     "shown": 0,
+     "found_range": [
+      0.7018346989112435,
+      0.9881331046384677
+     ],
+     "rejected_range": [
+      0.0,
+      0.2038833035964871
+     ]
+    },
+    "capsules": {
+     "defective": 15,
+     "found": 12,
+     "found_or_shown": 14,
+     "good": 15,
+     "rejected": 0,
+     "shown": 0,
+     "found_range": [
+      0.548145510759447,
+      0.9295245070826609
+     ],
+     "rejected_range": [
+      0.0,
+      0.2038833035964871
+     ]
+    },
+    "cashew": {
+     "defective": 15,
+     "found": 13,
+     "found_or_shown": 14,
+     "good": 15,
+     "rejected": 0,
+     "shown": 2,
+     "found_range": [
+      0.6211801694601944,
+      0.9626387412357151
+     ],
+     "rejected_range": [
+      0.0,
+      0.2038833035964871
+     ]
+    },
+    "chewinggum": {
+     "defective": 15,
+     "found": 14,
+     "found_or_shown": 15,
+     "good": 15,
+     "rejected": 0,
+     "shown": 0,
+     "found_range": [
+      0.7018346989112435,
+      0.9881331046384677
+     ],
+     "rejected_range": [
+      0.0,
+      0.2038833035964871
+     ]
+    },
+    "fryum": {
+     "defective": 15,
+     "found": 14,
+     "found_or_shown": 14,
+     "good": 15,
+     "rejected": 0,
+     "shown": 0,
+     "found_range": [
+      0.7018346989112435,
+      0.9881331046384677
+     ],
+     "rejected_range": [
+      0.0,
+      0.2038833035964871
+     ]
+    },
+    "macaroni1": {
+     "defective": 15,
+     "found": 14,
+     "found_or_shown": 15,
+     "good": 15,
+     "rejected": 1,
+     "shown": 2,
+     "found_range": [
+      0.7018346989112435,
+      0.9881331046384677
+     ],
+     "rejected_range": [
+      0.01186689536153232,
+      0.2981653010887565
+     ]
+    },
+    "macaroni2": {
+     "defective": 15,
+     "found": 14,
+     "found_or_shown": 15,
+     "good": 15,
+     "rejected": 0,
+     "shown": 0,
+     "found_range": [
+      0.7018346989112435,
+      0.9881331046384677
+     ],
+     "rejected_range": [
+      0.0,
+      0.2038833035964871
+     ]
+    },
+    "pcb1": {
+     "defective": 15,
+     "found": 15,
+     "found_or_shown": 15,
+     "good": 15,
+     "rejected": 1,
+     "shown": 1,
+     "found_range": [
+      0.7961166964035129,
+      1.0
+     ],
+     "rejected_range": [
+      0.01186689536153232,
+      0.2981653010887565
+     ]
+    },
+    "pcb2": {
+     "defective": 15,
+     "found": 15,
+     "found_or_shown": 15,
+     "good": 15,
+     "rejected": 0,
+     "shown": 0,
+     "found_range": [
+      0.7961166964035129,
+      1.0
+     ],
+     "rejected_range": [
+      0.0,
+      0.2038833035964871
+     ]
+    },
+    "pcb3": {
+     "defective": 15,
+     "found": 15,
+     "found_or_shown": 15,
+     "good": 15,
+     "rejected": 2,
+     "shown": 4,
+     "found_range": [
+      0.7961166964035129,
+      1.0
+     ],
+     "rejected_range": [
+      0.03736125876428492,
+      0.37881983053980567
+     ]
+    },
+    "pcb4": {
+     "defective": 15,
+     "found": 15,
+     "found_or_shown": 15,
+     "good": 15,
+     "rejected": 0,
+     "shown": 0,
+     "found_range": [
+      0.7961166964035129,
+      1.0
+     ],
+     "rejected_range": [
+      0.0,
+      0.2038833035964871
+     ]
+    },
+    "pipe_fryum": {
+     "defective": 15,
+     "found": 15,
+     "found_or_shown": 15,
+     "good": 15,
+     "rejected": 1,
+     "shown": 1,
+     "found_range": [
+      0.7961166964035129,
+      1.0
+     ],
+     "rejected_range": [
+      0.01186689536153232,
+      0.2981653010887565
+     ]
+    },
+    "all": {
+     "defective": 180,
+     "found": 170,
+     "found_or_shown": 177,
+     "good": 180,
+     "rejected": 5,
+     "shown": 10,
+     "found_range": [
+      0.9007683861541395,
+      0.9695467265175343
+     ],
+     "rejected_range": [
+      0.011922121957608806,
+      0.06336807082873787
+     ]
+    }
+   }
+  },
+  "pairs": {
+   "found": {
+    "both": 164,
+    "only_inspector": 8,
+    "only_claude": 6,
+    "neither": 2,
+    "p": 0.79052734375
+   },
+   "rejected": {
+    "both": 1,
+    "only_inspector": 4,
+    "only_claude": 4,
+    "neither": 171,
+    "p": 1.0
+   }
+  },
+  "ranking": {
+   "Inspector": 0.997037037037037,
+   "Claude": 0.9961111111111111
+  }
+ },
+ "one_photo": {
+  "usd": 0.007448909444444444,
+  "seconds": 2.45
+ },
+ "settings": {
+  "model": "claude-sonnet-5-6",
+  "effort": "medium",
+  "max_tokens": 8000,
+  "prompt_and_examples": "2519e3afcccda7fb"
+ }
+}

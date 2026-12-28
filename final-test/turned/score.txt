@@ -1,0 +1,21 @@
+It found 156 of 160 defective parts (97.5%) and wrongly rejected 22 of 1606 good ones (1.4%).
+
+| Product | Defective parts found | 95% range | Good parts rejected | 95% range | Found or shown to a person | Good parts shown |
+|---|---|---|---|---|---|---|
+| pcb1 | 40 of 40 (100.0%) | 91.2 to 100.0 | 9 of 402 (2.2%) | 1.2 to 4.2 | 100.0% | 3.0% |
+| pcb2 | 39 of 40 (97.5%) | 87.1 to 99.6 | 6 of 400 (1.5%) | 0.7 to 3.2 | 97.5% | 1.2% |
+| pcb3 | 39 of 40 (97.5%) | 87.1 to 99.6 | 6 of 402 (1.5%) | 0.7 to 3.2 | 97.5% | 1.0% |
+| pcb4 | 38 of 40 (95.0%) | 83.5 to 98.6 | 1 of 402 (0.2%) | 0.0 to 1.4 | 97.5% | 0.5% |
+| all | 156 of 160 (97.5%) | 93.7 to 99.0 | 22 of 1606 (1.4%) | 0.9 to 2.1 | 98.1% | 1.4% |
+
+Product recognised: 1766 of 1766
+
+The map on the defective pictures:
+
+| Product | Strongest point on the defect | On it or one cell beside it | Overlap | Overlap in cells | AP of cells |
+|---|---|---|---|---|---|
+| pcb1 | 92.5% | 97.5% | 0.28 | 0.54 | 0.85 |
+| pcb2 | 92.5% | 95.0% | 0.26 | 0.53 | 0.77 |
+| pcb3 | 82.5% | 90.0% | 0.24 | 0.47 | 0.72 |
+| pcb4 | 97.5% | 100.0% | 0.40 | 0.54 | 0.80 |
+| mean | 91.2% | 95.6% | 0.30 | 0.52 | 0.79 |

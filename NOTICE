@@ -1,0 +1,27 @@
+The code in this folder is under the MIT licence (file LICENSE). Parts of the finished model and the data come from others.
+
+DINOv2 with registers (base size)
+    Copyright (c) Meta Platforms, Inc. and affiliates. Apache License 2.0, full text in licenses/Apache-2.0.txt
+    Code:    https://github.com/facebookresearch/dinov2
+    Weights: https://huggingface.co/facebook/dinov2-with-registers-base
+    final/model.pt and final/model.onnx contain these weights in changed form. What was changed: the last 6 of the 12 blocks were
+    trained further on the photos named below; the table of positions was resized to 32 x 42 squares; outputs for the score, the map
+    and the product were added; model.pt is stored in half precision. These changes are under the Apache License 2.0 too.
+
+VisA (Visual Anomaly dataset)
+    Yang Zou, Jongheon Jeong, Latha Pemula, Dongqing Zhang, Onkar Dabeer: "SPot-the-Difference Self-Supervised Pre-training
+    for Anomaly Detection and Segmentation", ECCV 2022, https://arxiv.org/abs/2207.14315
+    Creative Commons Attribution 4.0 (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
+    Data: https://github.com/amazon-science/spot-diff
+    The models were trained on the photos and masks of the training part of the split "2cls_highshot". The photos were given new
+    names. Five things from VisA are part of this folder:
+    - examples/good.jpg and examples/defective.jpg: the photos t03690 and t03865 (product pcb3), changed only in their names;
+    - docs/example.png: four photos (t04130, t03868, t02074, t05777), cropped and marked;
+    - docs/inspector.gif: twelve photos of the test part (s03510, s02879, s03562, s00984, s01795, s00423,
+      s01134, s02873, s03743, s02010, s02878, s00543), cropped, resized and marked;
+    - the products, labels and names of the defects in cross-validation/ and final-test/looked-at.csv;
+    - in compare_claude/: the products in the lists and answers, and in examples.json the names of the defects and the places of the
+      damage, worked out from the masks.
+
+ResNet-50 (only for the comparison, not part of this folder)
+    Weights: torchvision, https://download.pytorch.org/models/resnet50-11ad3fa6.pth

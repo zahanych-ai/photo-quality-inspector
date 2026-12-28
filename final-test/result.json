@@ -1,0 +1,718 @@
+{
+ "counts": {
+  "candle": {
+   "defective": 40,
+   "found": 37,
+   "found_or_shown": 37,
+   "good": 400,
+   "rejected": 2,
+   "shown": 2,
+   "found_range": [
+    0.8013576634835684,
+    0.9741639744267374
+   ],
+   "rejected_range": [
+    0.0013722529423762734,
+    0.01804491859572699
+   ]
+  },
+  "capsules": {
+   "defective": 40,
+   "found": 38,
+   "found_or_shown": 40,
+   "good": 241,
+   "rejected": 0,
+   "shown": 0,
+   "found_range": [
+    0.8349612250489412,
+    0.9861793327384413
+   ],
+   "rejected_range": [
+    0.0,
+    0.015689576834119486
+   ]
+  },
+  "cashew": {
+   "defective": 40,
+   "found": 38,
+   "found_or_shown": 39,
+   "good": 200,
+   "rejected": 4,
+   "shown": 2,
+   "found_range": [
+    0.8349612250489412,
+    0.9861793327384413
+   ],
+   "rejected_range": [
+    0.007804426362159347,
+    0.05028708724004507
+   ]
+  },
+  "chewinggum": {
+   "defective": 40,
+   "found": 38,
+   "found_or_shown": 38,
+   "good": 201,
+   "rejected": 2,
+   "shown": 0,
+   "found_range": [
+    0.8349612250489412,
+    0.9861793327384413
+   ],
+   "rejected_range": [
+    0.0027329718000322738,
+    0.03554765226953201
+   ]
+  },
+  "fryum": {
+   "defective": 40,
+   "found": 39,
+   "found_or_shown": 40,
+   "good": 200,
+   "rejected": 0,
+   "shown": 1,
+   "found_range": [
+    0.8711863091181636,
+    0.9955731685462955
+   ],
+   "rejected_range": [
+    0.0,
+    0.018845326668962936
+   ]
+  },
+  "macaroni1": {
+   "defective": 40,
+   "found": 39,
+   "found_or_shown": 39,
+   "good": 400,
+   "rejected": 1,
+   "shown": 0,
+   "found_range": [
+    0.8711863091181636,
+    0.9955731685462955
+   ],
+   "rejected_range": [
+    0.00044144778192630255,
+    0.014023285228591623
+   ]
+  },
+  "macaroni2": {
+   "defective": 40,
+   "found": 39,
+   "found_or_shown": 39,
+   "good": 400,
+   "rejected": 1,
+   "shown": 0,
+   "found_range": [
+    0.8711863091181636,
+    0.9955731685462955
+   ],
+   "rejected_range": [
+    0.00044144778192630255,
+    0.014023285228591623
+   ]
+  },
+  "pcb1": {
+   "defective": 40,
+   "found": 39,
+   "found_or_shown": 39,
+   "good": 402,
+   "rejected": 5,
+   "shown": 4,
+   "found_range": [
+    0.8711863091181636,
+    0.9955731685462955
+   ],
+   "rejected_range": [
+    0.005324072904621568,
+    0.02878150842127365
+   ]
+  },
+  "pcb2": {
+   "defective": 40,
+   "found": 39,
+   "found_or_shown": 39,
+   "good": 400,
+   "rejected": 3,
+   "shown": 3,
+   "found_range": [
+    0.8711863091181636,
+    0.9955731685462955
+   ],
+   "rejected_range": [
+    0.00255388917540412,
+    0.021815720890284482
+   ]
+  },
+  "pcb3": {
+   "defective": 40,
+   "found": 39,
+   "found_or_shown": 39,
+   "good": 402,
+   "rejected": 4,
+   "shown": 1,
+   "found_range": [
+    0.8711863091181636,
+    0.9955731685462955
+   ],
+   "rejected_range": [
+    0.0038760700643807027,
+    0.02530147851317724
+   ]
+  },
+  "pcb4": {
+   "defective": 40,
+   "found": 38,
+   "found_or_shown": 39,
+   "good": 402,
+   "rejected": 2,
+   "shown": 1,
+   "found_range": [
+    0.8349612250489412,
+    0.9861793327384413
+   ],
+   "rejected_range": [
+    0.0013654204948858727,
+    0.017956062585997537
+   ]
+  },
+  "pipe_fryum": {
+   "defective": 40,
+   "found": 40,
+   "found_or_shown": 40,
+   "good": 200,
+   "rejected": 0,
+   "shown": 0,
+   "found_range": [
+    0.9123783975415363,
+    1.0
+   ],
+   "rejected_range": [
+    0.0,
+    0.018845326668962936
+   ]
+  },
+  "all": {
+   "defective": 480,
+   "found": 463,
+   "found_or_shown": 468,
+   "good": 3848,
+   "rejected": 24,
+   "shown": 14,
+   "found_range": [
+    0.9440176527990554,
+    0.9777718958502268
+   ],
+   "rejected_range": [
+    0.004194899204107035,
+    0.009263977396788295
+   ]
+  }
+ },
+ "product_right": 4328,
+ "pictures": 4328,
+ "map": {
+  "candle": {
+   "Strongest point on the defect": 0.875,
+   "On it or one cell beside it": 0.975,
+   "Overlap": 0.1787479069220075,
+   "Overlap in cells": 0.3900369748060789,
+   "AP of cells": 0.693584332482893
+  },
+  "capsules": {
+   "Strongest point on the defect": 1.0,
+   "On it or one cell beside it": 1.0,
+   "Overlap": 0.3634751192459167,
+   "Overlap in cells": 0.6290384883430732,
+   "AP of cells": 0.9407856848638794
+  },
+  "cashew": {
+   "Strongest point on the defect": 0.975,
+   "On it or one cell beside it": 0.975,
+   "Overlap": 0.2581097076961402,
+   "Overlap in cells": 0.47347582610981254,
+   "AP of cells": 0.9522448896808333
+  },
+  "chewinggum": {
+   "Strongest point on the defect": 0.95,
+   "On it or one cell beside it": 1.0,
+   "Overlap": 0.3789764222214185,
+   "Overlap in cells": 0.5980716650654275,
+   "AP of cells": 0.8950552059370656
+  },
+  "fryum": {
+   "Strongest point on the defect": 0.975,
+   "On it or one cell beside it": 1.0,
+   "Overlap": 0.2976589575652935,
+   "Overlap in cells": 0.5281023437478762,
+   "AP of cells": 0.9486590027949697
+  },
+  "macaroni1": {
+   "Strongest point on the defect": 0.95,
+   "On it or one cell beside it": 0.975,
+   "Overlap": 0.1481020114931156,
+   "Overlap in cells": 0.4898991966544039,
+   "AP of cells": 0.7655161967891371
+  },
+  "macaroni2": {
+   "Strongest point on the defect": 0.975,
+   "On it or one cell beside it": 0.975,
+   "Overlap": 0.16477618659140392,
+   "Overlap in cells": 0.5562043862208498,
+   "AP of cells": 0.7739943187119147
+  },
+  "pcb1": {
+   "Strongest point on the defect": 0.925,
+   "On it or one cell beside it": 0.975,
+   "Overlap": 0.2736374986746418,
+   "Overlap in cells": 0.5206207328367315,
+   "AP of cells": 0.8263881319529705
+  },
+  "pcb2": {
+   "Strongest point on the defect": 0.925,
+   "On it or one cell beside it": 0.95,
+   "Overlap": 0.2568110521899736,
+   "Overlap in cells": 0.5274872389888219,
+   "AP of cells": 0.765868324646132
+  },
+  "pcb3": {
+   "Strongest point on the defect": 0.9,
+   "On it or one cell beside it": 0.95,
+   "Overlap": 0.243979316033564,
+   "Overlap in cells": 0.4749769948453043,
+   "AP of cells": 0.7281861180387076
+  },
+  "pcb4": {
+   "Strongest point on the defect": 0.925,
+   "On it or one cell beside it": 0.975,
+   "Overlap": 0.399151016010584,
+   "Overlap in cells": 0.5460153360881775,
+   "AP of cells": 0.801955449955182
+  },
+  "pipe_fryum": {
+   "Strongest point on the defect": 0.925,
+   "On it or one cell beside it": 1.0,
+   "Overlap": 0.3043792047093508,
+   "Overlap in cells": 0.6120595079706934,
+   "AP of cells": 0.9767617918760583
+  }
+ },
+ "what": "final test, locked test part of VisA (2cls_highshot), one run on 2026-12-27",
+ "run": {
+  "pictures": 4328,
+  "unreadable": 0,
+  "seconds": 217.1,
+  "engine": "card",
+  "frozen": "b51fa20e3e4ad81dad6aa7ac14df13c0e8d6ed026fed4cd848b7bdd73ec1837f"
+ },
+ "target": {
+  "found_at_least": 0.95,
+  "rejected_at_most": 0.02,
+  "reached": true
+ },
+ "own_count": {
+  "candle": {
+   "defective": 40,
+   "found": 37,
+   "defective_shown": 0,
+   "missed": 3,
+   "good": 400,
+   "rejected": 2,
+   "good_shown": 2,
+   "passed": 396,
+   "found_range": [
+    0.8013576647568945,
+    0.9741639742254118
+   ],
+   "rejected_range": [
+    0.0013722529547103859,
+    0.018044918436243156
+   ]
+  },
+  "capsules": {
+   "defective": 40,
+   "found": 38,
+   "defective_shown": 2,
+   "missed": 0,
+   "good": 241,
+   "rejected": 0,
+   "good_shown": 0,
+   "passed": 241,
+   "found_range": [
+    0.8349612263085903,
+    0.9861793326138516
+   ],
+   "rejected_range": [
+    0.0,
+    0.015689576590488127
+   ]
+  },
+  "cashew": {
+   "defective": 40,
+   "found": 38,
+   "defective_shown": 1,
+   "missed": 1,
+   "good": 200,
+   "rejected": 4,
+   "good_shown": 2,
+   "passed": 194,
+   "found_range": [
+    0.8349612263085903,
+    0.9861793326138516
+   ],
+   "rejected_range": [
+    0.0078044264163494685,
+    0.050287086905826436
+   ]
+  },
+  "chewinggum": {
+   "defective": 40,
+   "found": 38,
+   "defective_shown": 0,
+   "missed": 2,
+   "good": 201,
+   "rejected": 2,
+   "good_shown": 0,
+   "passed": 199,
+   "found_range": [
+    0.8349612263085903,
+    0.9861793326138516
+   ],
+   "rejected_range": [
+    0.0027329718246046197,
+    0.03554765196043719
+   ]
+  },
+  "fryum": {
+   "defective": 40,
+   "found": 39,
+   "defective_shown": 1,
+   "missed": 0,
+   "good": 200,
+   "rejected": 0,
+   "good_shown": 1,
+   "passed": 199,
+   "found_range": [
+    0.8711863103652591,
+    0.9955731684973186
+   ],
+   "rejected_range": [
+    0.0,
+    0.018845326377266575
+   ]
+  },
+  "macaroni1": {
+   "defective": 40,
+   "found": 39,
+   "defective_shown": 0,
+   "missed": 1,
+   "good": 400,
+   "rejected": 1,
+   "good_shown": 0,
+   "passed": 399,
+   "found_range": [
+    0.8711863103652591,
+    0.9955731684973186
+   ],
+   "rejected_range": [
+    0.0004414477868016351,
+    0.01402328507582339
+   ]
+  },
+  "macaroni2": {
+   "defective": 40,
+   "found": 39,
+   "defective_shown": 0,
+   "missed": 1,
+   "good": 400,
+   "rejected": 1,
+   "good_shown": 0,
+   "passed": 399,
+   "found_range": [
+    0.8711863103652591,
+    0.9955731684973186
+   ],
+   "rejected_range": [
+    0.0004414477868016351,
+    0.01402328507582339
+   ]
+  },
+  "pcb1": {
+   "defective": 40,
+   "found": 39,
+   "defective_shown": 0,
+   "missed": 1,
+   "good": 402,
+   "rejected": 5,
+   "good_shown": 4,
+   "passed": 393,
+   "found_range": [
+    0.8711863103652591,
+    0.9955731684973186
+   ],
+   "rejected_range": [
+    0.005324072938332806,
+    0.028781508243331182
+   ]
+  },
+  "pcb2": {
+   "defective": 40,
+   "found": 39,
+   "defective_shown": 0,
+   "missed": 1,
+   "good": 400,
+   "rejected": 3,
+   "good_shown": 3,
+   "passed": 394,
+   "found_range": [
+    0.8711863103652591,
+    0.9955731684973186
+   ],
+   "rejected_range": [
+    0.0025538891952499396,
+    0.021815720724032123
+   ]
+  },
+  "pcb3": {
+   "defective": 40,
+   "found": 39,
+   "defective_shown": 0,
+   "missed": 1,
+   "good": 402,
+   "rejected": 4,
+   "good_shown": 1,
+   "passed": 397,
+   "found_range": [
+    0.8711863103652591,
+    0.9955731684973186
+   ],
+   "rejected_range": [
+    0.003876070091290196,
+    0.025301478341300646
+   ]
+  },
+  "pcb4": {
+   "defective": 40,
+   "found": 38,
+   "defective_shown": 1,
+   "missed": 1,
+   "good": 402,
+   "rejected": 2,
+   "good_shown": 1,
+   "passed": 399,
+   "found_range": [
+    0.8349612263085903,
+    0.9861793326138516
+   ],
+   "rejected_range": [
+    0.0013654205071585556,
+    0.017956062427286004
+   ]
+  },
+  "pipe_fryum": {
+   "defective": 40,
+   "found": 40,
+   "defective_shown": 0,
+   "missed": 0,
+   "good": 200,
+   "rejected": 0,
+   "good_shown": 0,
+   "passed": 200,
+   "found_range": [
+    0.9123783988027133,
+    1.0
+   ],
+   "rejected_range": [
+    0.0,
+    0.018845326377266575
+   ]
+  },
+  "all": {
+   "defective": 480,
+   "found": 463,
+   "defective_shown": 5,
+   "missed": 12,
+   "good": 3848,
+   "rejected": 24,
+   "good_shown": 14,
+   "passed": 3810,
+   "found_range": [
+    0.9440176529951589,
+    0.9777718957695786
+   ],
+   "rejected_range": [
+    0.004194899217072393,
+    0.009263977368301465
+   ]
+  }
+ },
+ "own_map_mean": {
+  "strongest_point_cell_touches_defect": 0.9416666666666668,
+  "same_or_one_cell_beside": 0.9791666666666666,
+  "overlap_at_photo_size": 0.27231703327945084,
+  "strongest_point_pixel_on_defect": 0.5812499999999999
+ },
+ "boards_turned": {
+  "pairs": {
+   "good boards rejected": {
+    "of": 1606,
+    "as_they_are": 14,
+    "turned": 22,
+    "as_range": [
+     0.0051997926015562405,
+     0.014579458731689901
+    ],
+    "turned_range": [
+     0.009063633937552922,
+     0.020654484302326977
+    ],
+    "only_as_they_are": 4,
+    "only_turned": 12,
+    "sign_test_p": 0.076812744140625,
+    "shown_as_they_are": 9,
+    "shown_turned": 23
+   },
+   "defective boards found": {
+    "of": 160,
+    "as_they_are": 155,
+    "turned": 156,
+    "as_range": [
+     0.9289397087143583,
+     0.9865794833123556
+    ],
+    "turned_range": [
+     0.9374901071333326,
+     0.9902360074537374
+    ],
+    "only_as_they_are": 0,
+    "only_turned": 1,
+    "sign_test_p": 1.0,
+    "shown_as_they_are": 1,
+    "shown_turned": 1
+   }
+  },
+  "score": {
+   "counts": {
+    "pcb1": {
+     "defective": 40,
+     "found": 40,
+     "found_or_shown": 40,
+     "good": 402,
+     "rejected": 9,
+     "shown": 12,
+     "found_range": [
+      0.9123783975415363,
+      1.0
+     ],
+     "rejected_range": [
+      0.011822251882776025,
+      0.04199546043646826
+     ]
+    },
+    "pcb2": {
+     "defective": 40,
+     "found": 39,
+     "found_or_shown": 39,
+     "good": 400,
+     "rejected": 6,
+     "shown": 5,
+     "found_range": [
+      0.8711863091181636,
+      0.9955731685462955
+     ],
+     "rejected_range": [
+      0.006892291879069094,
+      0.03233463376937552
+     ]
+    },
+    "pcb3": {
+     "defective": 40,
+     "found": 39,
+     "found_or_shown": 39,
+     "good": 402,
+     "rejected": 6,
+     "shown": 4,
+     "found_range": [
+      0.8711863091181636,
+      0.9955731685462955
+     ],
+     "rejected_range": [
+      0.006857913951120934,
+      0.03217570012311155
+     ]
+    },
+    "pcb4": {
+     "defective": 40,
+     "found": 38,
+     "found_or_shown": 39,
+     "good": 402,
+     "rejected": 1,
+     "shown": 2,
+     "found_range": [
+      0.8349612250489412,
+      0.9861793327384413
+     ],
+     "rejected_range": [
+      0.00043925084865450124,
+      0.013954199483891636
+     ]
+    },
+    "all": {
+     "defective": 160,
+     "found": 156,
+     "found_or_shown": 157,
+     "good": 1606,
+     "rejected": 22,
+     "shown": 23,
+     "found_range": [
+      0.9374901067223826,
+      0.9902360075215391
+     ],
+     "rejected_range": [
+      0.009063633908382964,
+      0.02065448436802282
+     ]
+    }
+   },
+   "product_right": 1766,
+   "pictures": 1766,
+   "map": {
+    "pcb1": {
+     "Strongest point on the defect": 0.925,
+     "On it or one cell beside it": 0.975,
+     "Overlap": 0.28196483421487695,
+     "Overlap in cells": 0.541501429330604,
+     "AP of cells": 0.8480169618414619
+    },
+    "pcb2": {
+     "Strongest point on the defect": 0.925,
+     "On it or one cell beside it": 0.95,
+     "Overlap": 0.2582648558903646,
+     "Overlap in cells": 0.5297338059582145,
+     "AP of cells": 0.7724125929690858
+    },
+    "pcb3": {
+     "Strongest point on the defect": 0.825,
+     "On it or one cell beside it": 0.9,
+     "Overlap": 0.239117078154317,
+     "Overlap in cells": 0.4658862271834231,
+     "AP of cells": 0.7183681155431618
+    },
+    "pcb4": {
+     "Strongest point on the defect": 0.975,
+     "On it or one cell beside it": 1.0,
+     "Overlap": 0.40408196308552036,
+     "Overlap in cells": 0.5431812295807765,
+     "AP of cells": 0.802013384541139
+    }
+   }
+  },
+  "run": {
+   "pictures": 1766,
+   "unreadable": 0,
+   "seconds": 97.8,
+   "engine": "card",
+   "frozen": "b51fa20e3e4ad81dad6aa7ac14df13c0e8d6ed026fed4cd848b7bdd73ec1837f"
+  }
+ }
+}
